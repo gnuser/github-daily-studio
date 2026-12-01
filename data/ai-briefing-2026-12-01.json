@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "title": "AI 日报",
+  "generated_at": "2026-12-01T02:57:36.931357+00:00",
+  "window": {
+    "start": "2026-11-30T11:00:00+08:00",
+    "end": "2026-12-01T02:57:36.931357+00:00"
+  },
+  "summary": "Google 将允许保留搜索历史，同时退出未来活动的生成式 AI 训练。",
+  "coverage_note": "依据官方公告独立整理。来源只标注 11 月 30 日，无法确认严格落入北京时间过去 24 小时窗口；未获原始来源确认的消息不收录。",
+  "items": [
+    {
+      "id": "google-search-training-control",
+      "category": "产品",
+      "title": "Google 新增搜索历史的 AI 训练开关",
+      "summary": "Google 宣布推出独立设置：用户可以继续保存搜索服务历史，同时不让未来在 Search、Maps 和 Shopping 中的活动用于训练生成式 AI 模型。该设置将在未来数月逐步面向全球推出；公告没有承诺撤回此前已用于训练的数据。",
+      "event_date": "2026-11-30",
+      "date_precision": "day",
+      "collected_at": "2026-12-01T02:57:36.931357+00:00",
+      "source": {
+        "title": "Google · Search Services History controls",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      }
+    }
+  ]
+}
