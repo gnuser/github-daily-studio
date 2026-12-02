@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T03:04:56.697Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10776692342,
+      "place_id": 134649509355224,
+      "name": "Snipe For Animals",
+      "playing": 53740,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/134649509355224",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-5aef48540ad485c8193476bed98d1570/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10777355901,
+      "place_id": 101616003958148,
+      "name": "One Block Horrors But Gun",
+      "playing": 50523,
+      "genre": "Survival",
+      "approval": 79,
+      "url": "https://www.roblox.com/games/101616003958148",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2ed0ae1e94f1dc58476d6b5477773b31/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10776249452,
+      "place_id": 87976997054785,
+      "name": "[UPD🎄] Lifeguard Sim🌊",
+      "playing": 18671,
+      "genre": "Simulation",
+      "approval": 85,
+      "url": "https://www.roblox.com/games/87976997054785",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-adc06cc4c4dfa6b2117c269080c51f14/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10776162764,
+      "place_id": 91173480534811,
+      "name": "Realistic Ragdoll Traps",
+      "playing": 13298,
+      "genre": "Simulation",
+      "approval": 68,
+      "url": "https://www.roblox.com/games/91173480534811",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0de8a738b3dfe17a4bb19b8ec332ba92/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10777305926,
+      "place_id": 78203199643918,
+      "name": "untitled monkey game",
+      "playing": 42625,
+      "genre": "Survival",
+      "approval": 82,
+      "url": "https://www.roblox.com/games/78203199643918",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-9898e1964f26b68e87c9ff9bb734f36d/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10776404377,
+      "place_id": 80185241599008,
+      "name": " [🔨] Block Building Sandbox [PLOTS]",
+      "playing": 10640,
+      "genre": "Simulation",
+      "approval": 64,
+      "url": "https://www.roblox.com/games/80185241599008",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-83721f771c8d9df12dc170305de7de18/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10778452008,
+      "place_id": 79796059986653,
+      "name": "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+      "playing": 8393,
+      "genre": "Simulation",
+      "approval": 74,
+      "url": "https://www.roblox.com/games/79796059986653",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-eb76bb83ab04542c2e6bff2c7dcb5d50/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10776408857,
+      "place_id": 120413462077800,
+      "name": "Steal with Spider Arms🕷️",
+      "playing": 25110,
+      "genre": "Simulation",
+      "approval": 97,
+      "url": "https://www.roblox.com/games/120413462077800",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-688e6f91921565390ab166b64848dd78/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10775470399,
+      "place_id": 136123819990448,
+      "name": "[UPD] Candy Elimination 🍬",
+      "playing": 4031,
+      "genre": "Party & Casual",
+      "approval": 87,
+      "url": "https://www.roblox.com/games/136123819990448",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-5ccf7e86ab5a96a87ae63199e4b90dd9/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10775691788,
+      "place_id": 128516664027669,
+      "name": "Throw An Egg Into Space",
+      "playing": 11026,
+      "genre": "Simulation",
+      "approval": 92,
+      "url": "https://www.roblox.com/games/128516664027669",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-27abc9b5312dd3548cb4789b22d71b0e/768/432/Image/Png/noFilter"
+    }
+  ]
+}

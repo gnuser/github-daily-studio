@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "title": "AI 日报",
+  "generated_at": "2026-12-02T03:05:22.011645+00:00",
+  "window": {
+    "start": "2026-12-01T11:00:00+08:00",
+    "end": "2026-12-02T03:05:22.011645+00:00"
+  },
+  "summary": "CellGemma 开放细胞反应预测，Google 更新 AI 搜索报告与家长控制助手。",
+  "coverage_note": "依据官方原始来源独立整理。来源仅标注 12 月 1 日，无法确认严格落入北京时间过去 24 小时窗口。",
+  "items": [
+    {
+      "id": "cellgemma",
+      "category": "研究",
+      "title": "DeepMind 发布细胞反应预测模型 CellGemma",
+      "summary": "DeepMind 推出开放模型 CellGemma，用于预测人类细胞对候选药物和基因干预的反应，帮助研究人员筛选实验方向。官方称，与学术伙伴合作找到的部分候选药物可提高耐药肿瘤细胞对 CAR T 的敏感性，并已进行实验室验证；这仍是研究结果，不代表临床疗效已经确立。",
+      "event_date": "2026-12-01",
+      "date_precision": "day",
+      "collected_at": "2026-12-02T03:05:22.011645+00:00",
+      "source": {
+        "title": "Google · DeepMind 发布细胞反应预测模型 CellGemma",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      }
+    },
+    {
+      "id": "search-ai-insights",
+      "category": "产品",
+      "title": "Google 为 AI 搜索增加效果报告",
+      "summary": "Google 宣布推出新的 Search Console 数据和受众功能，帮助创作者、出版商及品牌了解网站在搜索 AI 功能中的表现。更新重点是流量与触达的可见性，让网站运营者更容易评估 AI 搜索带来的访问。",
+      "event_date": "2026-12-01",
+      "date_precision": "day",
+      "collected_at": "2026-12-02T03:05:22.011645+00:00",
+      "source": {
+        "title": "Google · Google 为 AI 搜索增加效果报告",
+        "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+      }
+    },
+    {
+      "id": "ask-family-link",
+      "category": "产品",
+      "title": "Family Link 加入 Gemini 对话助手",
+      "summary": "Google 在 Family Link 中加入 Ask Family Link，家长可通过对话了解孩子的数字使用习惯、调整设置和获取建议。官方说明，孩子的屏幕使用时长与家长控制设置不会用于训练生成式 AI 模型。",
+      "event_date": "2026-12-01",
+      "date_precision": "day",
+      "collected_at": "2026-12-02T03:05:22.011645+00:00",
+      "source": {
+        "title": "Google · Family Link 加入 Gemini 对话助手",
+        "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+      }
+    }
+  ]
+}
