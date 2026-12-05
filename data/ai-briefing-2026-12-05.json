@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "title": "AI 日报",
+  "generated_at": "2026-12-05T04:30:38.594459+00:00",
+  "window": {
+    "start": "2026-12-04T12:30:00+08:00",
+    "end": "2026-12-05T04:30:38.594459+00:00"
+  },
+  "summary": "Anthropic 公开预训练损失曲线，讨论如何衡量前沿模型能力。",
+  "coverage_note": "依据官方原始来源独立整理。来源只标注 12 月 4 日，无法确认严格落入北京时间过去 24 小时窗口。",
+  "items": [
+    {
+      "id": "anthropic-frontier-metrics",
+      "category": "研究",
+      "title": "Anthropic：不能只用预训练损失衡量模型能力",
+      "summary": "Jared Kaplan 公开 Anthropic 的预训练损失曲线，讨论其作为前沿 AI 发展限制指标的优缺点。他指出，损失无法覆盖强化学习带来的能力提升，也可能被训练选择影响；建议结合多项能力指标和独立评估。文章属于研究与治理建议，并非新模型发布。",
+      "event_date": "2026-12-04",
+      "date_precision": "day",
+      "collected_at": "2026-12-05T04:30:38.594459+00:00",
+      "source": {
+        "title": "Anthropic · Measuring model capabilities for pacing the frontier",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      }
+    }
+  ]
+}

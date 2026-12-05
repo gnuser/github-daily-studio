@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T04:30:16.883Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10776692342,
+      "place_id": 134649509355224,
+      "name": "Snipe For Animals",
+      "playing": 185439,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/134649509355224",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-5aef48540ad485c8193476bed98d1570/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10777339959,
+      "place_id": 132267442422228,
+      "name": "🌳 Build Outdoor Houses!",
+      "playing": 24941,
+      "genre": "Simulation",
+      "approval": 69,
+      "url": "https://www.roblox.com/games/132267442422228",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-1beedde2c2d418162ab6e1f34ee87f86/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10775691788,
+      "place_id": 128516664027669,
+      "name": "Throw An Egg Into Space",
+      "playing": 49311,
+      "genre": "Simulation",
+      "approval": 93,
+      "url": "https://www.roblox.com/games/128516664027669",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-27abc9b5312dd3548cb4789b22d71b0e/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10776162764,
+      "place_id": 91173480534811,
+      "name": "Realistic Ragdoll Traps",
+      "playing": 35700,
+      "genre": "Simulation",
+      "approval": 72,
+      "url": "https://www.roblox.com/games/91173480534811",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0de8a738b3dfe17a4bb19b8ec332ba92/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10778750266,
+      "place_id": 71816964379167,
+      "name": "Jupiter Incident: 2011",
+      "playing": 19948,
+      "genre": "Survival",
+      "approval": 85,
+      "url": "https://www.roblox.com/games/71816964379167",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-10a3587e616132bf492bfc2e97bcb90b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10775233577,
+      "place_id": 135213262003668,
+      "name": "Grow Wings!",
+      "playing": 25154,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/135213262003668",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-b2547a1e26e68fa89d131ac3106b9066/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10778887318,
+      "place_id": 86643068378208,
+      "name": "Realistic Bike Crashes",
+      "playing": 9485,
+      "genre": "Simulation",
+      "approval": 70,
+      "url": "https://www.roblox.com/games/86643068378208",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2852083c8e1767888f1c7c8aada9b30b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10776408857,
+      "place_id": 120413462077800,
+      "name": "Steal with Spider Arms🕷️",
+      "playing": 50940,
+      "genre": "Simulation",
+      "approval": 97,
+      "url": "https://www.roblox.com/games/120413462077800",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c7cc062065febf728291ba2031a32da3/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10777305926,
+      "place_id": 78203199643918,
+      "name": "untitled monkey game",
+      "playing": 46836,
+      "genre": "Survival",
+      "approval": 82,
+      "url": "https://www.roblox.com/games/78203199643918",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-1f87f4f23b1fd5d43e6d22a66ed84428/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10777522599,
+      "place_id": 130651619661025,
+      "name": "Ragdoll MMA Club 🥊",
+      "playing": 11759,
+      "genre": "Action",
+      "approval": 75,
+      "url": "https://www.roblox.com/games/130651619661025",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-d34379a6368655bc7331e0246dd4f148/768/432/Image/Png/noFilter"
+    }
+  ]
+}
