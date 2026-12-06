@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "title": "AI 日报",
+  "generated_at": "2026-12-06T12:10:56.742619+00:00",
+  "window": {
+    "start": "2026-12-05T12:10:56.742619+00:00",
+    "end": "2026-12-06T12:10:56.742619+00:00"
+  },
+  "summary": "OpenAI 与 Anthropic 联合说明 AI 密码学研究发现及防御迁移计划。",
+  "coverage_note": "本次于北京时间晚间补执行，时间均为实际采集时间。原始公告只标注 12 月 5 日，无法确认严格落入过去 24 小时窗口。",
+  "items": [
+    {
+      "id": "joint-cryptography-statement",
+      "category": "安全",
+      "title": "OpenAI 与 Anthropic 发布密码学联合声明",
+      "summary": "两家公司称，在测试未发布模型时分别发现部分现有密码学的数学弱点，已向美国政府报告，未公开攻击方法。声明称这些发现不影响 NIST 后量子标准，也不构成对公众的即时威胁；双方计划把自身系统迁移到后量子密码的时间提前至 2027 年上半年，关键系统更早完成。",
+      "event_date": "2026-12-05",
+      "date_precision": "day",
+      "collected_at": "2026-12-06T12:10:56.742619+00:00",
+      "source": {
+        "title": "OpenAI · Joint statement on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      }
+    }
+  ]
+}
