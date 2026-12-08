@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "title": "AI 日报",
+  "generated_at": "2026-12-08T03:01:33.682179+00:00",
+  "window": {
+    "start": "2026-12-07T03:01:33.682179+00:00",
+    "end": "2026-12-08T03:01:33.682179+00:00"
+  },
+  "summary": "编程代理的社科随机试验公布，Pomelli 增加视频功能，AI 评估课程开放报名。",
+  "coverage_note": "依据官方原始来源独立整理。来源只标注 12 月 7 日，无法确认严格落入北京时间过去 24 小时窗口。",
+  "items": [
+    {
+      "id": "social-science-rct",
+      "category": "研究",
+      "title": "编程代理让研究项目增多，但论文产出尚未显著增加",
+      "summary": "Anthropic 公布一项六个月随机试验：400 名原本未使用编程代理的社科研究者获赠两个月 Claude Code。相比对照组，他们启动的实证项目多 14%，但提交或公开的论文数量未显著增加，自动评分也未显示质量提升。结果提示，数据获取和写作等环节仍可能限制产出。",
+      "event_date": "2026-12-07",
+      "date_precision": "day",
+      "collected_at": "2026-12-08T03:01:33.682179+00:00",
+      "source": {
+        "title": "编程代理让研究项目增多，但论文产出尚未显著增加 · 官方来源",
+        "url": "https://www.anthropic.com/research/social-science-rct"
+      }
+    },
+    {
+      "id": "pomelli-video",
+      "category": "产品",
+      "title": "Pomelli 新增三种宣传视频制作方式",
+      "summary": "Google Labs 为实验性营销工具 Pomelli 增加照片生成宣传短片、手机素材自动剪辑和静态图转循环视频。功能支持品牌配色、文字及音乐，目前在已开放地区面向成年用户免费提供英语版本。",
+      "event_date": "2026-12-07",
+      "date_precision": "day",
+      "collected_at": "2026-12-08T03:01:33.682179+00:00",
+      "source": {
+        "title": "Pomelli 新增三种宣传视频制作方式 · 官方来源",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
+      }
+    },
+    {
+      "id": "kaggle-eval-course",
+      "category": "开发",
+      "title": "Google 与 Kaggle 开放 AI 评估课程报名",
+      "summary": "五天免费 AI Evaluation Intensive 将于 2027 年 1 月 25—29 日举办。课程围绕代理的可重复评估，结合白皮书、代码实验和真实基准案例，面向已部署代理的开发者；12 月 7 日开放报名，课程尚未开课。",
+      "event_date": "2026-12-07",
+      "date_precision": "day",
+      "collected_at": "2026-12-08T03:01:33.682179+00:00",
+      "source": {
+        "title": "Google 与 Kaggle 开放 AI 评估课程报名 · 官方来源",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      }
+    }
+  ]
+}
