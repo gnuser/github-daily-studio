@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "title": "AI 日报",
+  "generated_at": "2026-12-09T02:58:30.165062+00:00",
+  "window": {
+    "start": "2026-12-08T02:58:30.165062+00:00",
+    "end": "2026-12-09T02:58:30.165062+00:00"
+  },
+  "summary": "Claude 收紧密码分析用途，Codex 参与漏洞响应，Google 公布洪水预报试点。",
+  "coverage_note": "依据官方原始来源独立整理。来源只标注 12 月 8 日，无法确认严格落入北京时间过去 24 小时窗口。",
+  "items": [
+    {
+      "id": "claude-cryptanalysis",
+      "category": "安全",
+      "title": "Claude 限制研究破解通用密码算法的新方法",
+      "summary": "Anthropic 更新使用政策，并在 Opus 5.5、Fable 5.2 和 Mythos 5.2 上启用防护，覆盖所有客户。应用加密和修复加密代码缺陷仍属允许用途；官方也承认，新限制可能误拦部分正常数学研究。",
+      "event_date": "2026-12-08",
+      "date_precision": "day",
+      "collected_at": "2026-12-09T02:58:30.165062+00:00",
+      "source": {
+        "title": "Claude 限制研究破解通用密码算法的新方法 · 官方来源",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      }
+    },
+    {
+      "id": "codex-vulnerability-response",
+      "category": "安全",
+      "title": "Codex 参与跨产品漏洞排查与补丁前防护",
+      "summary": "OpenAI 披露与 Searchlight Cyber 调查 NemesIIS 的过程：使用 Codex 分析 Exchange 与 SharePoint 二进制文件，在自有实验环境核验不同攻击条件，并测试临时防护。微软已发布安全更新，影响范围不只这两款产品。",
+      "event_date": "2026-12-08",
+      "date_precision": "day",
+      "collected_at": "2026-12-09T02:58:30.165062+00:00",
+      "source": {
+        "title": "Codex 参与跨产品漏洞排查与补丁前防护 · 官方来源",
+        "url": "https://openai.com/index/vulnerability-response-with-ai/"
+      }
+    },
+    {
+      "id": "google-wmo-flood",
+      "category": "研究",
+      "title": "四国洪水预报试点显示，本地水文数据仍很关键",
+      "summary": "Google 与 WMO 公布捷克、尼日利亚、乌拉圭及越南试点结果。加入本地历史水位站数据后，全球机器学习模型的预报表现改善；捷克本地模型在短期预测仍有优势。研究支持用全球模型补足缺测地区，而非替代当地预报体系。",
+      "event_date": "2026-12-08",
+      "date_precision": "day",
+      "collected_at": "2026-12-09T02:58:30.165062+00:00",
+      "source": {
+        "title": "四国洪水预报试点显示，本地水文数据仍很关键 · 官方来源",
+        "url": "https://www.research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+      }
+    }
+  ]
+}

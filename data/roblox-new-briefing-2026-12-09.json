@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T02:57:41.917Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10774764208,
+      "place_id": 127888232241302,
+      "name": "[UPD3] Anime Pixel Legends",
+      "playing": 519741,
+      "genre": "RPG",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/127888232241302",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-b12272c1ef4bd94ead23568fdfb26722/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10768372261,
+      "place_id": 99890824883215,
+      "name": "Patrol Sim",
+      "playing": 21977,
+      "genre": "Simulation",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/99890824883215",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-7b8a5edebe166259aa2d910d9c419a36/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10776692342,
+      "place_id": 134649509355224,
+      "name": "Snipe For Animals",
+      "playing": 154670,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/134649509355224",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-5aef48540ad485c8193476bed98d1570/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10776816185,
+      "place_id": 115862955981341,
+      "name": "Road to Area 51",
+      "playing": 38620,
+      "genre": "Adventure",
+      "approval": 93,
+      "url": "https://www.roblox.com/games/115862955981341",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2d69c28c8129e3052bda57dd0ca65c9c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10778887318,
+      "place_id": 86643068378208,
+      "name": "Realistic Bike Crashes",
+      "playing": 15607,
+      "genre": "Simulation",
+      "approval": 76,
+      "url": "https://www.roblox.com/games/86643068378208",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2852083c8e1767888f1c7c8aada9b30b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10774945867,
+      "place_id": 137903283126131,
+      "name": "[🐶PETS] Flood a House",
+      "playing": 10759,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/137903283126131",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-687512939d8d8425ff1dabd00304a0fb/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10776415800,
+      "place_id": 107048881548426,
+      "name": "100% MURDERER",
+      "playing": 11121,
+      "genre": "Survival",
+      "approval": 97,
+      "url": "https://www.roblox.com/games/107048881548426",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-4883a4f0229cfb354270720a38178e85/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10780095983,
+      "place_id": 83267598392288,
+      "name": "Horror One Block [GUNS]",
+      "playing": 11778,
+      "genre": "Survival",
+      "approval": 84,
+      "url": "https://www.roblox.com/games/83267598392288",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-9a7b48456982504ae42abee6bd3367fa/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10777508357,
+      "place_id": 111362636621019,
+      "name": "Survive the Liminal Train",
+      "playing": 16140,
+      "genre": "Party & Casual",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/111362636621019",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0914b41accc84266ad7b96fba225de30/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10776916779,
+      "place_id": 110352796298780,
+      "name": "Be a Sniper! [JAPAN! 👹]",
+      "playing": 7299,
+      "genre": "Shooter",
+      "approval": 80,
+      "url": "https://www.roblox.com/games/110352796298780",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-9167ff04b78a0eb30e0fa00e4d2f818f/768/432/Image/Png/noFilter"
+    }
+  ]
+}
