@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T03:17:20.676Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10776816185,
+      "place_id": 115862955981341,
+      "name": "Road to Area 51",
+      "playing": 55677,
+      "genre": "Adventure",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/115862955981341",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2d69c28c8129e3052bda57dd0ca65c9c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10777508357,
+      "place_id": 111362636621019,
+      "name": "Survive the Liminal Train",
+      "playing": 19295,
+      "genre": "Party & Casual",
+      "approval": 93,
+      "url": "https://www.roblox.com/games/111362636621019",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0914b41accc84266ad7b96fba225de30/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10777975337,
+      "place_id": 89144409092527,
+      "name": "Cross Country 🚗 [Road Trip]",
+      "playing": 12785,
+      "genre": "Adventure",
+      "approval": 82,
+      "url": "https://www.roblox.com/games/89144409092527",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-9fbe30a6f50807523e5e16f467ce74cf/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10776720353,
+      "place_id": 128907779901494,
+      "name": "DONT SLIP",
+      "playing": 12578,
+      "genre": "Survival",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/128907779901494",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-b3465459bea62e6fd4fd7b116d3ed6e6/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10775691788,
+      "place_id": 128516664027669,
+      "name": "Throw An Egg Into Space",
+      "playing": 49259,
+      "genre": "Simulation",
+      "approval": 95,
+      "url": "https://www.roblox.com/games/128516664027669",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-27abc9b5312dd3548cb4789b22d71b0e/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10768372261,
+      "place_id": 99890824883215,
+      "name": "Patrol Sim",
+      "playing": 24835,
+      "genre": "Simulation",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/99890824883215",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-7b8a5edebe166259aa2d910d9c419a36/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10776415800,
+      "place_id": 107048881548426,
+      "name": "100% MURDERER",
+      "playing": 11934,
+      "genre": "Survival",
+      "approval": 97,
+      "url": "https://www.roblox.com/games/107048881548426",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-4883a4f0229cfb354270720a38178e85/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10776505075,
+      "place_id": 125668991074299,
+      "name": "Build an AI",
+      "playing": 24614,
+      "genre": "Simulation",
+      "approval": 88,
+      "url": "https://www.roblox.com/games/125668991074299",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-ebbf9fa6b310c70f44c0b89dfccffd3e/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10778887318,
+      "place_id": 86643068378208,
+      "name": "Realistic Bike Crashes",
+      "playing": 19561,
+      "genre": "Simulation",
+      "approval": 77,
+      "url": "https://www.roblox.com/games/86643068378208",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2852083c8e1767888f1c7c8aada9b30b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10774538332,
+      "place_id": 105806886567421,
+      "name": "Clean a Pool!💦",
+      "playing": 15021,
+      "genre": "Simulation",
+      "approval": 84,
+      "url": "https://www.roblox.com/games/105806886567421",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-b5cafd7a6fe05068827c373df0176f9d/768/432/Image/Png/noFilter"
+    }
+  ]
+}
