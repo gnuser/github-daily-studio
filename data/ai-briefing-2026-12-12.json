@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "title": "AI 日报",
+  "generated_at": "2026-12-12T02:58:36.811462+00:00",
+  "window": {
+    "start": "2026-12-11T02:58:36.811462+00:00",
+    "end": "2026-12-12T02:58:36.811462+00:00"
+  },
+  "summary": "Anthropic 发布应对 AI 攻击的防御实践文章。",
+  "coverage_note": "依据官方原始来源独立整理。来源只标注 12 月 11 日，无法确认严格落入北京时间过去 24 小时窗口。",
+  "items": [
+    {
+      "id": "anthropic-defenders-transition",
+      "category": "安全",
+      "title": "Anthropic 建议把 AI 防御落实到暴露面、补丁和日志",
+      "summary": "Anthropic 网络安全负责人发布实践文章，提出缩小互联网暴露面、加快关键补丁、强化认证与第三方权限、完善终端响应和日志调查。文章还介绍 Claude Security 插件近期新增的攻击面分析能力，并强调读取日志的代理应使用独立身份、只读权限，且把日志内容视为不可信输入。",
+      "event_date": "2026-12-11",
+      "date_precision": "day",
+      "collected_at": "2026-12-12T02:58:36.811462+00:00",
+      "source": {
+        "title": "Giving defenders the advantage in the AI transition",
+        "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+      }
+    }
+  ]
+}
