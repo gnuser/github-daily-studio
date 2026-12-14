@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "title": "AI 日报",
+  "generated_at": "2026-12-14T03:25:56.514668+00:00",
+  "window": {
+    "start": "2026-12-13T03:25:56.514668+00:00",
+    "end": "2026-12-14T03:25:56.514668+00:00"
+  },
+  "summary": "本次未核验到过去 24 小时内可靠的重要新增动态。",
+  "coverage_note": "已检索 OpenAI、Anthropic、Google 与 Fireworks 官方来源。近期报道中的 Anthropic 用户调查官方日期为 12 月 10 日，Nano Banana 3 为 12 月 8 日，未将后续报道日期当作发布日。本记录不代表所有来源均无更新。",
+  "items": []
+}
