@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T02:58:47.139Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10780711325,
+      "place_id": 127201779012941,
+      "name": "Bike Engine [NEW]",
+      "playing": 11339,
+      "genre": "Simulation",
+      "approval": 80,
+      "url": "https://www.roblox.com/games/127201779012941",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-5a1aac0575d6b1d37d017c0372860ea0/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10781144004,
+      "place_id": 127663147015342,
+      "name": "TROLL Hug Stairs",
+      "playing": 11377,
+      "genre": "Obby & Platformer",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/127663147015342",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-1edcf3a1ae6493345f2f1eb75efd4786/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10780320827,
+      "place_id": 92528719214375,
+      "name": " Ragdoll Prison",
+      "playing": 19978,
+      "genre": "Simulation",
+      "approval": 58,
+      "url": "https://www.roblox.com/games/92528719214375",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-93d27c70f829896b05a239fea50ea3f9/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10776692342,
+      "place_id": 134649509355224,
+      "name": "Snipe For Animals",
+      "playing": 175639,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/134649509355224",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-cb163c5cccdb71a0357806c0da9758aa/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10776720353,
+      "place_id": 128907779901494,
+      "name": "DONT SLIP",
+      "playing": 22087,
+      "genre": "Survival",
+      "approval": 90,
+      "url": "https://www.roblox.com/games/128907779901494",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-b3465459bea62e6fd4fd7b116d3ed6e6/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10781071412,
+      "place_id": 100292535792154,
+      "name": "One Block Horrors But Gun",
+      "playing": 10466,
+      "genre": "Survival",
+      "approval": 89,
+      "url": "https://www.roblox.com/games/100292535792154",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-fbe5af0e897a40cb934004c92e1db800/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10776816185,
+      "place_id": 115862955981341,
+      "name": "Road to Area 51",
+      "playing": 91113,
+      "genre": "Adventure",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/115862955981341",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2d69c28c8129e3052bda57dd0ca65c9c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10780718533,
+      "place_id": 92738402078843,
+      "name": "Make a Story! [Puzzle]",
+      "playing": 10585,
+      "genre": "Adventure",
+      "approval": 67,
+      "url": "https://www.roblox.com/games/92738402078843",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c0b6050460f384f6ededa804c39ab6ae/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10779088451,
+      "place_id": 127369006718953,
+      "name": "(UPD 3) Perfect Driveway",
+      "playing": 6753,
+      "genre": "Simulation",
+      "approval": 68,
+      "url": "https://www.roblox.com/games/127369006718953",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-e145b8ec68132ab1a1f32262d4565e72/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10778312932,
+      "place_id": 91523653293303,
+      "name": "Real Plane Damage [CRASH PHYSICS]",
+      "playing": 19714,
+      "genre": "Simulation",
+      "approval": 89,
+      "url": "https://www.roblox.com/games/91523653293303",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-4333f89afcab92dfdb4ac52a3e36ab64/768/432/Image/Png/noFilter"
+    }
+  ]
+}
