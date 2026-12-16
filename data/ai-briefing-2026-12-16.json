@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "title": "AI 日报",
+  "generated_at": "2026-12-16T02:58:45.063909+00:00",
+  "window": {
+    "start": "2026-12-15T02:58:45.063909+00:00",
+    "end": "2026-12-16T02:58:45.063909+00:00"
+  },
+  "summary": "Gemini Decision 2 发布；Anthropic 更新代理研究与经济数据；ChatGPT Plus 开放 dot 邮件。",
+  "coverage_note": "依据官方原始来源独立整理。来源仅标注 12 月 15 日，无法确认严格落入过去 24 小时窗口；测试结果按官方报告表述。",
+  "items": [
+    {
+      "id": "gemini-decision-2",
+      "category": "模型",
+      "title": "Google 发布 Gemini Decision 2",
+      "summary": "该模型面向评分与决策任务，原生支持文字、图片、音频、视频和 PDF。Google 称其多模态与长上下文准确率提升、速度快于上一代；现可在 AI Studio 使用，企业平台处于公开预览。公告价格为每百万输入 token 0.10 美元，不收输出 token 费用。",
+      "event_date": "2026-12-15",
+      "date_precision": "day",
+      "collected_at": "2026-12-16T02:58:45.063909+00:00",
+      "source": {
+        "title": "Gemini Decision 2: A frontier decision model",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      }
+    },
+    {
+      "id": "anthropic-scaling-agents",
+      "category": "研究",
+      "title": "Anthropic 报告：扩大代理团队主要缩短任务时间",
+      "summary": "Anthropic 在内部研发与科学任务测试中发现，较大代理团队更快达到给定成绩，小团队获得足够时间后也能追上。抗体设计模拟中，100 个代理约用一半时间达到 10 个代理的预测设计质量；这属于早期测试，并非已验证的药物疗效。",
+      "event_date": "2026-12-15",
+      "date_precision": "day",
+      "collected_at": "2026-12-16T02:58:45.063909+00:00",
+      "source": {
+        "title": "Evidence from scaling agents at Anthropic",
+        "url": "https://www.anthropic.com/institute/scaling-agents"
+      }
+    },
+    {
+      "id": "anthropic-economic-december",
+      "category": "数据",
+      "title": "Anthropic 经济指数改为按月发布",
+      "summary": "本次数据覆盖至 2026 年 10 月，包含 Chat/Cowork、第一方 API 与 Claude Code。后续计划在月份结束约 45 天后公布，并记录历史修订。采样、分类和过滤流程已调整，官方建议将新序列作为独立基线，避免直接拼接旧报告。",
+      "event_date": "2026-12-15",
+      "date_precision": "day",
+      "collected_at": "2026-12-16T02:58:45.063909+00:00",
+      "source": {
+        "title": "Anthropic Economic Index data release: December 2026",
+        "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+      }
+    },
+    {
+      "id": "chatgpt-dot-email-plus",
+      "category": "产品",
+      "title": "ChatGPT Plus 开始开放 dot 邮件功能",
+      "summary": "用户可为 dot 领取邮箱地址，通过转发邮件、附件或抄送来交办任务，无需连接自己的收件箱。Plus、Pro 与 Business 用户也可让 dot 代发邮件、读取回复；官方表示其他收件人可以回复，但只有账户本人能向 dot 下达指令。",
+      "event_date": "2026-12-15",
+      "date_precision": "day",
+      "collected_at": "2026-12-16T02:58:45.063909+00:00",
+      "source": {
+        "title": "ChatGPT release notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      }
+    }
+  ]
+}
