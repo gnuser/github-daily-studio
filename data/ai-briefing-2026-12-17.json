@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "title": "AI 日报",
+  "generated_at": "2026-12-17T02:58:51.757045+00:00",
+  "window": {
+    "start": "2026-12-16T02:58:51.757045+00:00",
+    "end": "2026-12-17T02:58:51.757045+00:00"
+  },
+  "summary": "Google 发布面向受审核合作伙伴的 Gemini Titanium 网络防御模型。",
+  "coverage_note": "依据官方原始公告独立整理。来源只标注 12 月 16 日，无法确认严格落入过去 24 小时窗口。检索中 Google 科研案例与 AI Studio 更新标注 12 月 15 日，未当作今日新增。",
+  "items": [
+    {
+      "id": "gemini-titanium",
+      "category": "安全",
+      "title": "Gemini Titanium 通过 Fairwind Beacon 向获批伙伴开放",
+      "summary": "Google 推出专门面向网络防御的 Gemini Titanium。访问入口是 Fairwind 项目新增的 Beacon 层级，要求额外审核和更严格的安全控制，当前面向获批合作伙伴，不能视为普通用户已可直接使用的公开模型。",
+      "event_date": "2026-12-16",
+      "date_precision": "day",
+      "collected_at": "2026-12-17T02:58:51.757045+00:00",
+      "source": {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+    }
+  ]
+}
