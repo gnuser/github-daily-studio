@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-12-18T03:20:33.826Z",
+  "sources": {
+    "trending_today": "https://github.com/trending?since=daily"
+  },
+  "counts": {
+    "trending": 11
+  },
+  "trending": [
+    {
+      "rank": 1,
+      "owner": "openai",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "html_url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stargazers_count": 11374,
+      "forks_count": 1346,
+      "stars_today": 1248,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 2,
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stargazers_count": 351010,
+      "forks_count": 29758,
+      "stars_today": 1347,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 3,
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stargazers_count": 72651,
+      "forks_count": 7106,
+      "stars_today": 1265,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 4,
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "html_url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stargazers_count": 6063,
+      "forks_count": 646,
+      "stars_today": 265,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 5,
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "full_name": "danieldaeschle/rusty-teams",
+      "html_url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stargazers_count": 3090,
+      "forks_count": 330,
+      "stars_today": 670,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 6,
+      "owner": "gofiber",
+      "name": "fiber",
+      "full_name": "gofiber/fiber",
+      "html_url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stargazers_count": 41005,
+      "forks_count": 2251,
+      "stars_today": 385,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 7,
+      "owner": "commaai",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "html_url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stargazers_count": 65413,
+      "forks_count": 11585,
+      "stars_today": 218,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 8,
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "html_url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stargazers_count": 40849,
+      "forks_count": 1082,
+      "stars_today": 369,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 9,
+      "owner": "Zaneris",
+      "name": "passenger",
+      "full_name": "Zaneris/passenger",
+      "html_url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stargazers_count": 2182,
+      "forks_count": 153,
+      "stars_today": 386,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 10,
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stargazers_count": 19294,
+      "forks_count": 3258,
+      "stars_today": 1419,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 11,
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "html_url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stargazers_count": 339868,
+      "forks_count": 30260,
+      "stars_today": 571,
+      "source_lists": [
+        "trending-today"
+      ]
+    }
+  ]
+}

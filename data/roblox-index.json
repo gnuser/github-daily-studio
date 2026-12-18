@@ -1,5 +1,12 @@
 [
   {
+    "id": "roblox-2026-12-18",
+    "type": "roblox",
+    "date": "2026-12-18",
+    "title": "Roblox 热门",
+    "dataUrl": "./data/roblox-briefing-2026-12-18.json"
+  },
+  {
     "id": "roblox-2026-12-17",
     "type": "roblox",
     "date": "2026-12-17",
