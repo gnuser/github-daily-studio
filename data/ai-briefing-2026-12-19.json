@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "title": "AI 日报",
+  "generated_at": "2026-12-19T03:05:00.346737+00:00",
+  "window": {
+    "start": "2026-12-18T03:05:00.346737+00:00",
+    "end": "2026-12-19T03:05:00.346737+00:00"
+  },
+  "summary": "GPT-Live-1.2 支持实时视频；Claude 更新自托管代理和浏览器登录能力。",
+  "coverage_note": "依据官方原始来源独立整理。来源只标注 12 月 18 日，无法确认严格落入过去 24 小时窗口。Google 年度回顾未作为新模型发布收录。",
+  "items": [
+    {
+      "id": "gpt-live-12",
+      "category": "模型",
+      "title": "GPT-Live-1.2 加入实时视频输入",
+      "summary": "新模型可在说话时继续处理声音和画面，支持 ChatGPT 手机端实时摄像头及屏幕分享，也向 API 开发者开放。官方区分了两个版本：GPT-Live-1.2 支持视频；面向 Free 和 Go 的 Quip 仅支持音频，且未提供 API。",
+      "event_date": "2026-12-18",
+      "date_precision": "day",
+      "collected_at": "2026-12-19T03:05:00.346737+00:00",
+      "source": {
+        "title": "GPT-Live-1.2 system card",
+        "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+      }
+    },
+    {
+      "id": "claude-agent-proxy",
+      "category": "开发",
+      "title": "Claude Code 自托管 Agent Proxy 进入测试",
+      "summary": "Anthropic 宣布自托管 Agent Proxy 开放 beta，让自托管运行器中的 Claude Code 会话访问内部 API 与工具，同时无需把服务凭证交给会话。公告描述的是凭证隔离能力，实际部署仍需配置对应访问权限。",
+      "event_date": "2026-12-18",
+      "date_precision": "day",
+      "collected_at": "2026-12-19T03:05:00.346737+00:00",
+      "source": {
+        "title": "Claude Changelog",
+        "url": "https://claude.com/changelog"
+      }
+    },
+    {
+      "id": "claude-browser-logins",
+      "category": "产品",
+      "title": "Claude 云浏览器新增保存登录与安全输入",
+      "summary": "Claude 浏览器任务现可保存登录，供以后访问同一站点使用；PIN 和 API key 可通过安全表单输入。Team 用户还可在确认后让 Claude 填入找到的两步验证码。这些功能涉及不同计划与开放范围，以账户实际可用功能为准。",
+      "event_date": "2026-12-18",
+      "date_precision": "day",
+      "collected_at": "2026-12-19T03:05:00.346737+00:00",
+      "source": {
+        "title": "Claude Changelog",
+        "url": "https://claude.com/changelog"
+      }
+    }
+  ]
+}
