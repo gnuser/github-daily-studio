@@ -1,0 +1,221 @@
+{
+  "generated_at": "2026-12-20T03:55:31.686Z",
+  "sources": {
+    "trending_today": "https://github.com/trending?since=daily"
+  },
+  "counts": {
+    "trending": 14
+  },
+  "trending": [
+    {
+      "rank": 1,
+      "owner": "google",
+      "name": "GNM",
+      "full_name": "google/GNM",
+      "html_url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stargazers_count": 3082,
+      "forks_count": 292,
+      "stars_today": 351,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 2,
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "html_url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stargazers_count": 5492,
+      "forks_count": 352,
+      "stars_today": 1319,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 3,
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stargazers_count": 52224,
+      "forks_count": 7600,
+      "stars_today": 91,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 4,
+      "owner": "HiveForensics-AI",
+      "name": "knolo-core",
+      "full_name": "HiveForensics-AI/knolo-core",
+      "html_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stargazers_count": 499,
+      "forks_count": 277,
+      "stars_today": 21,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 5,
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stargazers_count": 353162,
+      "forks_count": 29935,
+      "stars_today": 1170,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 6,
+      "owner": "commaai",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "html_url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stargazers_count": 66242,
+      "forks_count": 11642,
+      "stars_today": 382,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 7,
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "html_url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stargazers_count": 11157,
+      "forks_count": 909,
+      "stars_today": 595,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 8,
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "full_name": "NVIDIA/physicsnemo",
+      "html_url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stargazers_count": 4158,
+      "forks_count": 909,
+      "stars_today": 304,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 9,
+      "owner": "antirez",
+      "name": "ds4",
+      "full_name": "antirez/ds4",
+      "html_url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stargazers_count": 24888,
+      "forks_count": 2448,
+      "stars_today": 77,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 10,
+      "owner": "0x4m4",
+      "name": "hexstrike-ai",
+      "full_name": "0x4m4/hexstrike-ai",
+      "html_url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stargazers_count": 15818,
+      "forks_count": 3280,
+      "stars_today": 299,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 11,
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "full_name": "seemoo-lab/openhaystack",
+      "html_url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "stargazers_count": 15000,
+      "forks_count": 755,
+      "stars_today": 128,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 12,
+      "owner": "immich-app",
+      "name": "immich",
+      "full_name": "immich-app/immich",
+      "html_url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stargazers_count": 122388,
+      "forks_count": 7960,
+      "stars_today": 165,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 13,
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "html_url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stargazers_count": 7163,
+      "forks_count": 721,
+      "stars_today": 464,
+      "source_lists": [
+        "trending-today"
+      ]
+    },
+    {
+      "rank": 14,
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "full_name": "HKUDS/Vibe-Trading",
+      "html_url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stargazers_count": 40785,
+      "forks_count": 6578,
+      "stars_today": 78,
+      "source_lists": [
+        "trending-today"
+      ]
+    }
+  ]
+}

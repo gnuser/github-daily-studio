@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T03:55:27.296Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "top-playing-now",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10774764208,
+      "place_id": 127888232241302,
+      "name": "Anime Pixel Legends",
+      "playing": 911147,
+      "genre": "RPG",
+      "approval": 93,
+      "url": "https://www.roblox.com/games/127888232241302",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-77fbc13317bffbd53bca574d6e0ad42f/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10563114921,
+      "place_id": 107778070777162,
+      "name": "Steal An Egg",
+      "playing": 765960,
+      "genre": "Simulation",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/107778070777162",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-875b2a6dc156ce6dd64eb637e73238ce/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 66654135,
+      "place_id": 142823291,
+      "name": "Murder Mystery 2",
+      "playing": 472591,
+      "genre": "Survival",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/142823291",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-fe7335c3ad752e84323cd81ae38de69a/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 1686885941,
+      "place_id": 4924922222,
+      "name": "Brookhaven 🏡RP",
+      "playing": 409570,
+      "genre": "Roleplay & Avatar Sim",
+      "approval": 86,
+      "url": "https://www.roblox.com/games/4924922222",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-72a42cb469c26c80a6d1e7f651cd05e1/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 994732206,
+      "place_id": 2753915549,
+      "name": "Blox Fruits",
+      "playing": 408841,
+      "genre": "RPG",
+      "approval": 92,
+      "url": "https://www.roblox.com/games/2753915549",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-77b3430ced16006f6da18d6a77b95ea0/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 383310974,
+      "place_id": 920587237,
+      "name": "[DAY 19 🎁] Adopt Me!",
+      "playing": 227124,
+      "genre": "Roleplay & Avatar Sim",
+      "approval": 86,
+      "url": "https://www.roblox.com/games/920587237",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-fe96cd9097f5915f9678c706023ac002/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10776692342,
+      "place_id": 134649509355224,
+      "name": "Snipe For Animals",
+      "playing": 224373,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/134649509355224",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c80b41dd2de15da63acde7543fc39762/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 7326934954,
+      "place_id": 79546208627805,
+      "name": "99 Nights in the Forest 🔦",
+      "playing": 216876,
+      "genre": "Survival",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/79546208627805",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-ee923b1e9ac5564624ee9c484006166c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 6035872082,
+      "place_id": 17625359962,
+      "name": "[🏆] RIVALS",
+      "playing": 202487,
+      "genre": "Shooter",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/17625359962",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-85b58ec5987844cb7dd03d90a77a756c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 5750914919,
+      "place_id": 16732694052,
+      "name": "Fisch🎄❄️[NORTHERN]",
+      "playing": 194055,
+      "genre": "Simulation",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/16732694052",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-307fff65158c6773ad19bd161bc2eaa5/768/432/Image/Png/noFilter"
+    }
+  ]
+}

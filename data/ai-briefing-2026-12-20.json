@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "title": "AI 日报",
+  "generated_at": "2026-12-20T03:56:14.848863+00:00",
+  "window": {
+    "start": "2026-12-19T03:56:14.848863+00:00",
+    "end": "2026-12-20T03:56:14.848863+00:00"
+  },
+  "summary": "本次未核实到过去 24 小时内的重要新增 AI 公告。",
+  "coverage_note": "已检索 OpenAI、Anthropic 与 Google 官方来源。Gemini Helium 和 Anthropic 扩展 AI 研究限制的原始公告均标注 12 月 18 日，未将 12 月 19 日的转述日期当作新发布。未收录无法核实原始发布时间的消息。",
+  "items": []
+}
