@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "title": "AI 日报",
+  "generated_at": "2026-12-21T03:01:22.760997+00:00",
+  "window": {
+    "start": "2026-12-20T03:01:22.760997+00:00",
+    "end": "2026-12-21T03:01:22.760997+00:00"
+  },
+  "summary": "本次未核实到过去 24 小时内的重要新增 AI 公告。",
+  "coverage_note": "已检索 OpenAI、Anthropic、Google 与 Meta 原始来源。Meta Muse Glimmer 1.5 官方日期为 12 月 18 日；SpannerCG 包已在数日前发布，未将新近报道日期视作首次发布。未收录缺乏可靠事件日期的消息。",
+  "items": []
+}
