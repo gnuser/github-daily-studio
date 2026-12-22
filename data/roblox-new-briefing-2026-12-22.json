@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:05:23.419Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10780276483,
+      "place_id": 94916318916766,
+      "name": "Mouse Hide & Seek",
+      "playing": 28695,
+      "genre": "Party & Casual",
+      "approval": 83,
+      "url": "https://www.roblox.com/games/94916318916766",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-3f53a99defe62a49371996431a7932c4/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10779859122,
+      "place_id": 111608858745844,
+      "name": "Thrift Off!",
+      "playing": 72779,
+      "genre": "Roleplay & Avatar Sim",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/111608858745844",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-e1d441f63dce8401b08ec7f0f21970b5/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10781882949,
+      "place_id": 127962920034579,
+      "name": "THE BLEAK",
+      "playing": 30843,
+      "genre": "Survival",
+      "approval": 92,
+      "url": "https://www.roblox.com/games/127962920034579",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-90249bbc16746169bd361fd1d2924e53/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10783202440,
+      "place_id": 138528152638785,
+      "name": "Make Them Fit! ✂️",
+      "playing": 16444,
+      "genre": "Puzzle",
+      "approval": 64,
+      "url": "https://www.roblox.com/games/138528152638785",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-822ad973b7ef55688fe9d1de78dccb9e/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10779440287,
+      "place_id": 115294138309655,
+      "name": "GOOF [HORROR]",
+      "playing": 34568,
+      "genre": "Survival",
+      "approval": 89,
+      "url": "https://www.roblox.com/games/115294138309655",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-3bac02467a25f8e9816b2cb082b3880b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10789991794,
+      "place_id": 71589465531690,
+      "name": "Santa Doesn't Knock [HORROR]",
+      "playing": 16093,
+      "genre": "Survival",
+      "approval": 87,
+      "url": "https://www.roblox.com/games/71589465531690",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-a8fc4000b93432adfb68d2fe34087d2c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10781957975,
+      "place_id": 132831063119847,
+      "name": "[REPORT CARDS] Be a teacher!",
+      "playing": 22092,
+      "genre": "Simulation",
+      "approval": 84,
+      "url": "https://www.roblox.com/games/132831063119847",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-67d12669bd35941b65d1aa54ff4bb698/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10776816185,
+      "place_id": 115862955981341,
+      "name": "🎁Road to Area 51",
+      "playing": 111953,
+      "genre": "Adventure",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/115862955981341",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2d69c28c8129e3052bda57dd0ca65c9c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10778675848,
+      "place_id": 135410206508285,
+      "name": "[👽] The Last Train [Anomaly]",
+      "playing": 18517,
+      "genre": "Survival",
+      "approval": 75,
+      "url": "https://www.roblox.com/games/135410206508285",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-1d2024f190708cd10ddf044e0cded31e/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10779741483,
+      "place_id": 125207366640886,
+      "name": "Decorate Rooms",
+      "playing": 6397,
+      "genre": "Simulation",
+      "approval": 75,
+      "url": "https://www.roblox.com/games/125207366640886",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-d3a537d5a2155a9aae57739af8dd3fff/768/432/Image/Png/noFilter"
+    }
+  ]
+}

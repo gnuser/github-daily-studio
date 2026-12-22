@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "title": "AI 日报",
+  "generated_at": "2026-12-22T03:40:07.248748+00:00",
+  "window": {
+    "start": "2026-12-21T03:40:07.248748+00:00",
+    "end": "2026-12-22T03:40:07.248748+00:00"
+  },
+  "summary": "Claude 5.6 发布，API 迁移有变化；3D Builds 开放测试。",
+  "coverage_note": "依据官方公告独立整理。来源日期精确到日，无法确认每项严格落在过去 24 小时内。未收录仅有媒体报道、尚未核验原始来源的消息。",
+  "items": [
+    {
+      "id": "claude-56",
+      "category": "模型",
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 发布",
+      "summary": "Anthropic 更新两款主力模型，重点改善编码、分析和视觉工作，token 单价保持不变。Sonnet 5.6 成为免费账户默认模型。官方称新模型更擅长图表、空间理解和交互作品；这些能力描述仍需结合具体任务验证。",
+      "event_date": "2026-12-21",
+      "date_precision": "day",
+      "collected_at": "2026-12-22T03:40:07.248748+00:00",
+      "source": {
+        "title": "Anthropic 官方公告及更新记录",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    },
+    {
+      "id": "claude-56-api",
+      "category": "开发",
+      "title": "Claude 5.6 升级涉及 API 行为变化",
+      "summary": "官方更新记录提醒：新模型的结构化输出不再保证符合 schema；思考摘要改为整段返回；Sonnet 5.6 始终启用思考。Opus 5.6 默认需要数据保留，已有零保留安排的用户需先确认资格。迁移前应检查输出校验和请求参数。",
+      "event_date": "2026-12-21",
+      "date_precision": "day",
+      "collected_at": "2026-12-22T03:40:07.248748+00:00",
+      "source": {
+        "title": "Anthropic 官方公告及更新记录",
+        "url": "https://claude.com/changelog"
+      }
+    },
+    {
+      "id": "claude-3d",
+      "category": "产品",
+      "title": "Claude 3D Builds 开放测试",
+      "summary": "用户可以描述想制作的物体，由 Claude 生成可继续修改、测试和制作的三维模型。这项 beta 功能把 3D 设计加入交互作品流程，实际可用范围以账户为准。",
+      "event_date": "2026-12-21",
+      "date_precision": "day",
+      "collected_at": "2026-12-22T03:40:07.248748+00:00",
+      "source": {
+        "title": "Anthropic 官方公告及更新记录",
+        "url": "https://claude.com/changelog"
+      }
+    }
+  ]
+}
