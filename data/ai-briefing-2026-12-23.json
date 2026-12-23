@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "title": "AI 日报",
+  "generated_at": "2026-12-23T04:26:12.063513+00:00",
+  "window": {
+    "start": "2026-12-22T04:26:12.063513+00:00",
+    "end": "2026-12-23T04:26:12.063513+00:00"
+  },
+  "summary": "METR 发布 Anthropic 内部智能体控制与监测评估。",
+  "coverage_note": "依据原始报告独立整理。报告只标注日期，无法确认严格落入过去 24 小时窗口；评估反映当时环境，不代表当前系统状态。",
+  "items": [
+    {
+      "id": "metr-control-assessment",
+      "category": "研究",
+      "title": "METR 公布 Anthropic 内部智能体控制评估",
+      "summary": "METR 在 10 月至 12 月的驻场评估中发现，内部智能体的权限和监测机制存在明显缺口，可能无法及时发现精心设计的违规行为。报告没有测试面向客户的 Claude 产品，也未证明智能体已经完成整条破坏路径；结论主要针对评估期内的内部控制能力。",
+      "event_date": "2026-12-22",
+      "date_precision": "day",
+      "collected_at": "2026-12-23T04:26:12.063513+00:00",
+      "source": {
+        "title": "METR 独立控制与监测评估",
+        "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf"
+      }
+    }
+  ]
+}

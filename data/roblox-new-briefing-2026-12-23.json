@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T04:25:42.153Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10781882949,
+      "place_id": 127962920034579,
+      "name": "THE BLEAK",
+      "playing": 44797,
+      "genre": "Survival",
+      "approval": 92,
+      "url": "https://www.roblox.com/games/127962920034579",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-90249bbc16746169bd361fd1d2924e53/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10780276483,
+      "place_id": 94916318916766,
+      "name": "Mouse Hide & Seek",
+      "playing": 27252,
+      "genre": "Party & Casual",
+      "approval": 84,
+      "url": "https://www.roblox.com/games/94916318916766",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-3f53a99defe62a49371996431a7932c4/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10787551808,
+      "place_id": 110419815124197,
+      "name": "[✂️] Cut To Fit ",
+      "playing": 17213,
+      "genre": "Puzzle",
+      "approval": 59,
+      "url": "https://www.roblox.com/games/110419815124197",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-a7bbfb972fbe0b773129ec3b76966977/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10779859122,
+      "place_id": 111608858745844,
+      "name": "Thrift Off!",
+      "playing": 73755,
+      "genre": "Roleplay & Avatar Sim",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/111608858745844",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-e1d441f63dce8401b08ec7f0f21970b5/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10789991794,
+      "place_id": 71589465531690,
+      "name": "Santa Doesn't Knock [HORROR]",
+      "playing": 14929,
+      "genre": "Survival",
+      "approval": 87,
+      "url": "https://www.roblox.com/games/71589465531690",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-a8fc4000b93432adfb68d2fe34087d2c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10778937218,
+      "place_id": 117141287453995,
+      "name": "Crash Down a Hill ⛰️",
+      "playing": 28464,
+      "genre": "Simulation",
+      "approval": 76,
+      "url": "https://www.roblox.com/games/117141287453995",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-d930622853e1f33185bba49af24ae0cf/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10779440287,
+      "place_id": 115294138309655,
+      "name": "GOOF [HORROR]",
+      "playing": 34449,
+      "genre": "Survival",
+      "approval": 90,
+      "url": "https://www.roblox.com/games/115294138309655",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-3bac02467a25f8e9816b2cb082b3880b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10782095153,
+      "place_id": 88980472967773,
+      "name": "Grow A Concert",
+      "playing": 8138,
+      "genre": "Simulation",
+      "approval": 88,
+      "url": "https://www.roblox.com/games/88980472967773",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-fb5bc7f7deb0f4609e973df9694fa788/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10779741483,
+      "place_id": 125207366640886,
+      "name": "Decorate Rooms",
+      "playing": 5679,
+      "genre": "Simulation",
+      "approval": 74,
+      "url": "https://www.roblox.com/games/125207366640886",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-d3a537d5a2155a9aae57739af8dd3fff/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10782260608,
+      "place_id": 101555967733974,
+      "name": "[🛠️] Build Your Pixel Island!",
+      "playing": 12432,
+      "genre": "Simulation",
+      "approval": 67,
+      "url": "https://www.roblox.com/games/101555967733974",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-6bac65da91ff13f548698097fc1d63c4/768/432/Image/Png/noFilter"
+    }
+  ]
+}
