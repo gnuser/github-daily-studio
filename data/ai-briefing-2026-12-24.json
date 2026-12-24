@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "title": "AI 日报",
+  "generated_at": "2026-12-24T03:03:53.617102+00:00",
+  "window": {
+    "start": "2026-12-23T03:03:53.617102+00:00",
+    "end": "2026-12-24T03:03:53.617102+00:00"
+  },
+  "summary": "Google 发布日本创作者 AI 合作年度回顾。",
+  "coverage_note": "依据官方原文独立整理。此条为新发布的年度回顾，不代表合作项目均在当天启动；来源时间精确到日。",
+  "items": [
+    {
+      "id": "google-japan-creators",
+      "category": "行业",
+      "title": "Google 回顾与日本创作者的 AI 合作",
+      "summary": "Google 汇总了与 TBS、东京艺术大学、Square Enix 和福田美术馆在影视、教学、游戏及艺术展示中的合作案例，并提出继续探索支持创作者及分享价值的机制。这是对 2026 年工作的回顾，没有宣布新模型上线。",
+      "event_date": "2026-12-23",
+      "date_precision": "day",
+      "collected_at": "2026-12-24T03:03:53.617102+00:00",
+      "source": {
+        "title": "Google 日本创作者合作回顾",
+        "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/"
+      }
+    }
+  ]
+}
