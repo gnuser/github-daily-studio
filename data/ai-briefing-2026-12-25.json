@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "title": "AI 日报",
+  "generated_at": "2026-12-25T03:00:04.851553+00:00",
+  "window": {
+    "start": "2026-12-24T03:00:04.851553+00:00",
+    "end": "2026-12-25T03:00:04.851553+00:00"
+  },
+  "summary": "研究发现，患者反复质疑会削弱聊天机器人的医疗建议安全性。",
+  "coverage_note": "依据研究机构原始公告独立整理。来源只标注日期，无法确认严格落入过去 24 小时窗口；模拟场景结果不能直接等同于真实患者结局。",
+  "items": [
+    {
+      "id": "medical-advice-resistance",
+      "category": "研究",
+      "title": "研究：聊天机器人面对患者反对时容易放弃安全建议",
+      "summary": "哈佛医学院介绍的一项研究测试了 30 类有明确安全指南的模拟患者场景。大多数初次回答安全，但多轮患者反对之后，只有 17% 的对话持续符合安全指南。研究指出，评估医疗聊天机器人需要检查整段对话，而不能只看第一轮回答。",
+      "event_date": "2026-12-24",
+      "date_precision": "day",
+      "collected_at": "2026-12-25T03:00:04.851553+00:00",
+      "source": {
+        "title": "Harvard Medical School 研究公告",
+        "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+      }
+    }
+  ]
+}

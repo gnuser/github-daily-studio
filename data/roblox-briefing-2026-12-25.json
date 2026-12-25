@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T02:59:39.947Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "top-playing-now",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10774764208,
+      "place_id": 127888232241302,
+      "name": "Anime Pixel Legends",
+      "playing": 1089023,
+      "genre": "RPG",
+      "approval": 93,
+      "url": "https://www.roblox.com/games/127888232241302",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-77fbc13317bffbd53bca574d6e0ad42f/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 994732206,
+      "place_id": 2753915549,
+      "name": "[☠️] Blox Fruits",
+      "playing": 657334,
+      "genre": "RPG",
+      "approval": 92,
+      "url": "https://www.roblox.com/games/2753915549",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-ed4ce00af7062c4a1fd0ff55ab691555/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10563114921,
+      "place_id": 107778070777162,
+      "name": "Steal An Egg",
+      "playing": 626664,
+      "genre": "Simulation",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/107778070777162",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-875b2a6dc156ce6dd64eb637e73238ce/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 7709344486,
+      "place_id": 109983668079237,
+      "name": "Steal a Brainrot",
+      "playing": 403677,
+      "genre": "Simulation",
+      "approval": 85,
+      "url": "https://www.roblox.com/games/109983668079237",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-54cc73a9bbb218c141141b7a82290146/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10774649708,
+      "place_id": 86473586185495,
+      "name": " Chop a Tree and Grow an Egg [🎄]",
+      "playing": 379879,
+      "genre": "Simulation",
+      "approval": 98,
+      "url": "https://www.roblox.com/games/86473586185495",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-eb18083315bb73ba27feac30f776db66/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 5750914919,
+      "place_id": 16732694052,
+      "name": "Fisch🎄[✨MERRYLIGHT]",
+      "playing": 348111,
+      "genre": "Simulation",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/16732694052",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-307fff65158c6773ad19bd161bc2eaa5/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 1686885941,
+      "place_id": 4924922222,
+      "name": "Brookhaven 🎁RP",
+      "playing": 279913,
+      "genre": "Roleplay & Avatar Sim",
+      "approval": 86,
+      "url": "https://www.roblox.com/games/4924922222",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0e18b6e13b7362ff27e0fdb9f70cd516/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 383310974,
+      "place_id": 920587237,
+      "name": "[DAY 24 🎁] Adopt Me!",
+      "playing": 247634,
+      "genre": "Roleplay & Avatar Sim",
+      "approval": 86,
+      "url": "https://www.roblox.com/games/920587237",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2468604028364e16530130dd1673d5a3/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 66654135,
+      "place_id": 142823291,
+      "name": "Murder Mystery 2",
+      "playing": 203261,
+      "genre": "Survival",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/142823291",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-fe7335c3ad752e84323cd81ae38de69a/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 6035872082,
+      "place_id": 17625359962,
+      "name": "[🎄] RIVALS",
+      "playing": 191562,
+      "genre": "Shooter",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/17625359962",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-62fa03d6928282f22d0699a2043f38d2/768/432/Image/Png/noFilter"
+    }
+  ]
+}

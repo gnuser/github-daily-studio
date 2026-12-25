@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T02:59:41.599Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10786736060,
+      "place_id": 126076748899817,
+      "name": "Superhero Sim",
+      "playing": 12160,
+      "genre": "Simulation",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/126076748899817",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-8dce970e00d44184dcbacc47f84fa601/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10781882949,
+      "place_id": 127962920034579,
+      "name": "THE BLEAK",
+      "playing": 33982,
+      "genre": "Survival",
+      "approval": 92,
+      "url": "https://www.roblox.com/games/127962920034579",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-90249bbc16746169bd361fd1d2924e53/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10787551808,
+      "place_id": 110419815124197,
+      "name": "[✂️] Cut To Fit ",
+      "playing": 15472,
+      "genre": "Puzzle",
+      "approval": 63,
+      "url": "https://www.roblox.com/games/110419815124197",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-a7bbfb972fbe0b773129ec3b76966977/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10786821804,
+      "place_id": 123731982401408,
+      "name": "🎄Half Ragdoll",
+      "playing": 22863,
+      "genre": "Action",
+      "approval": 76,
+      "url": "https://www.roblox.com/games/123731982401408",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-57959108d6049f25f4fead2fc5d66e02/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10780276483,
+      "place_id": 94916318916766,
+      "name": "Mouse Hide & Seek",
+      "playing": 22498,
+      "genre": "Party & Casual",
+      "approval": 86,
+      "url": "https://www.roblox.com/games/94916318916766",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-3f53a99defe62a49371996431a7932c4/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10779440287,
+      "place_id": 115294138309655,
+      "name": "GOOF [HORROR]",
+      "playing": 28308,
+      "genre": "Survival",
+      "approval": 90,
+      "url": "https://www.roblox.com/games/115294138309655",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-3bac02467a25f8e9816b2cb082b3880b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10779831424,
+      "place_id": 139630962641651,
+      "name": "💧Water Minigames!",
+      "playing": 5072,
+      "genre": "Party & Casual",
+      "approval": 88,
+      "url": "https://www.roblox.com/games/139630962641651",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-ec6092cefb0e0669ef1370adad9ccbbb/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10778937218,
+      "place_id": 117141287453995,
+      "name": "[❄️] Crash Down a Hill ⛰️",
+      "playing": 23354,
+      "genre": "Simulation",
+      "approval": 77,
+      "url": "https://www.roblox.com/games/117141287453995",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-d930622853e1f33185bba49af24ae0cf/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10779859122,
+      "place_id": 111608858745844,
+      "name": "Thrift Off!",
+      "playing": 55046,
+      "genre": "Roleplay & Avatar Sim",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/111608858745844",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-e1d441f63dce8401b08ec7f0f21970b5/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10573800544,
+      "place_id": 86308313310741,
+      "name": "Racing Legends",
+      "playing": 5528,
+      "genre": "Simulation",
+      "approval": 82,
+      "url": "https://www.roblox.com/games/86308313310741",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-db3e020d4f6ef7751ffc1213dbb2704b/768/432/Image/Png/noFilter"
+    }
+  ]
+}
