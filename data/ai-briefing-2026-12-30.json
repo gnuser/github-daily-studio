@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "title": "AI 日报",
+  "generated_at": "2026-12-30T03:34:29.320929+00:00",
+  "window": {
+    "start": "2026-12-29T03:34:29.320929+00:00",
+    "end": "2026-12-30T03:34:29.320929+00:00"
+  },
+  "summary": "OpenAI 分享如何用声音提示玩家判断方位。",
+  "coverage_note": "官方教程标注了发布日期，未注明具体时刻。",
+  "items": [
+    {
+      "id": "openai-spatial-audio-guide",
+      "category": "开发",
+      "title": "OpenAI 发布 3D 场景音效设计指南",
+      "summary": "怎样让玩家只靠听觉就知道物体会从哪里出现？OpenAI 展示了用 ChatGPT 和 Codex 把场景拆成多个声源，分别生成音效，再试听并调整不合适的片段。",
+      "event_date": "2026-12-29",
+      "date_precision": "day",
+      "collected_at": "2026-12-30T03:34:29.320929+00:00",
+      "source": {
+        "title": "OpenAI Developers",
+        "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "title": "AI 日报",
+  "generated_at": "2026-12-29T03:06:56.995572+00:00",
+  "window": {
+    "start": "2026-12-28T03:06:56.995572+00:00",
+    "end": "2026-12-29T03:06:56.995572+00:00"
+  },
+  "summary": "Google 整理 AI 搜索的新年计划使用方法。",
+  "coverage_note": "依据官方博客正文独立整理，属于使用指南，不视为六项功能同时首发。",
+  "items": [
+    {
+      "id": "google-search-resolutions",
+      "category": "产品",
+      "title": "Google 发布 AI 搜索新年计划指南",
+      "summary": "Google 介绍用 AI Mode 安排训练、查找活动、规划旅行及生成购物清单的方法，并展示 Translate 语言练习和 Search Live 厨房问答。文中 Wallet 联动限定美国且需用户主动开启；指南未提供这些工具能提高目标完成率的研究证据。",
+      "event_date": "2026-12-28",
+      "date_precision": "day",
+      "collected_at": "2026-12-29T03:06:56.995572+00:00",
+      "source": {
+        "title": "Google 官方博客",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      }
+    }
+  ]
+}

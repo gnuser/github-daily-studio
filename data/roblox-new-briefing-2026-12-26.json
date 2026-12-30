@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:57:15.232Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10779831424,
+      "place_id": 139630962641651,
+      "name": "💧Water Minigames!",
+      "playing": 12707,
+      "genre": "Party & Casual",
+      "approval": 85,
+      "url": "https://www.roblox.com/games/139630962641651",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-ec6092cefb0e0669ef1370adad9ccbbb/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10786736060,
+      "place_id": 126076748899817,
+      "name": "[🎄] Superhero Sim",
+      "playing": 15922,
+      "genre": "Simulation",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/126076748899817",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-8dce970e00d44184dcbacc47f84fa601/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10782099613,
+      "place_id": 122758666247525,
+      "name": "HANG OR FALL",
+      "playing": 15597,
+      "genre": "Obby & Platformer",
+      "approval": 72,
+      "url": "https://www.roblox.com/games/122758666247525",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-eb6df9491666e6aa9ad35da0244e4ece/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10781882949,
+      "place_id": 127962920034579,
+      "name": "THE BLEAK",
+      "playing": 48492,
+      "genre": "Survival",
+      "approval": 92,
+      "url": "https://www.roblox.com/games/127962920034579",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-90249bbc16746169bd361fd1d2924e53/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10788077468,
+      "place_id": 101258063161533,
+      "name": "THATS NOT AUNTIE",
+      "playing": 27937,
+      "genre": "Adventure",
+      "approval": 93,
+      "url": "https://www.roblox.com/games/101258063161533",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-9cad8c4231405284fc0c364c9ea3c23f/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10786821804,
+      "place_id": 123731982401408,
+      "name": "🎄Half Ragdoll",
+      "playing": 31923,
+      "genre": "Action",
+      "approval": 75,
+      "url": "https://www.roblox.com/games/123731982401408",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-57959108d6049f25f4fead2fc5d66e02/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10787551808,
+      "place_id": 110419815124197,
+      "name": "[UPD✂️] Cut To Fit ",
+      "playing": 17846,
+      "genre": "Puzzle",
+      "approval": 64,
+      "url": "https://www.roblox.com/games/110419815124197",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-a7bbfb972fbe0b773129ec3b76966977/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10779440287,
+      "place_id": 115294138309655,
+      "name": "GOOF [HORROR]",
+      "playing": 42978,
+      "genre": "Survival",
+      "approval": 90,
+      "url": "https://www.roblox.com/games/115294138309655",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-3bac02467a25f8e9816b2cb082b3880b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10785770622,
+      "place_id": 94630599769845,
+      "name": "Clean the Driveway! 💦",
+      "playing": 2477,
+      "genre": "Simulation",
+      "approval": 84,
+      "url": "https://www.roblox.com/games/94630599769845",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-aa431b8b4fa146eeda0ec3f491ac6d71/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10778937218,
+      "place_id": 117141287453995,
+      "name": "[❄️] Crash Down a Hill ⛰️",
+      "playing": 28354,
+      "genre": "Simulation",
+      "approval": 77,
+      "url": "https://www.roblox.com/games/117141287453995",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-d930622853e1f33185bba49af24ae0cf/768/432/Image/Png/noFilter"
+    }
+  ]
+}

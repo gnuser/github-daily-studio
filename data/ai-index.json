@@ -1,5 +1,26 @@
 [
   {
+    "id": "ai-2026-12-30",
+    "type": "ai",
+    "date": "2026-12-30",
+    "title": "AI 日报",
+    "dataUrl": "./data/ai-briefing-2026-12-30.json"
+  },
+  {
+    "id": "ai-2026-12-29",
+    "type": "ai",
+    "date": "2026-12-29",
+    "title": "AI 日报",
+    "dataUrl": "./data/ai-briefing-2026-12-29.json"
+  },
+  {
+    "id": "ai-2026-12-28",
+    "type": "ai",
+    "date": "2026-12-28",
+    "title": "AI 日报",
+    "dataUrl": "./data/ai-briefing-2026-12-28.json"
+  },
+  {
     "id": "ai-2026-12-25",
     "type": "ai",
     "date": "2026-12-25",

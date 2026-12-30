@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T03:32:41.409Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10779111683,
+      "place_id": 137507173301352,
+      "name": "Be the Worst Student!",
+      "playing": 44747,
+      "genre": "Survival",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/137507173301352",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-e2a7dded4e4bf0d6b6e28829aae80e41/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10790264741,
+      "place_id": 109198498098714,
+      "name": "[🎄] Color Mix",
+      "playing": 27236,
+      "genre": "Puzzle",
+      "approval": 90,
+      "url": "https://www.roblox.com/games/109198498098714",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2193f81d1c04556ae269d422d767963d/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10787602997,
+      "place_id": 93424865142343,
+      "name": "Last Warzone",
+      "playing": 51102,
+      "genre": "Shooter",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/93424865142343",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-f947dcc86164e65cf28301af56e6952f/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10791341545,
+      "place_id": 103768140718781,
+      "name": "Surf Giant Wave",
+      "playing": 22889,
+      "genre": "Sports & Racing",
+      "approval": 97,
+      "url": "https://www.roblox.com/games/103768140718781",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c5e74984a845c2cb57b71986b140dd9c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10786884968,
+      "place_id": 98440368952605,
+      "name": "Phonk Chess",
+      "playing": 66581,
+      "genre": "Strategy",
+      "approval": 66,
+      "url": "https://www.roblox.com/games/98440368952605",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c3a19cd9f2a37a97d25c96dc0b01a2df/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10787579511,
+      "place_id": 118806259653756,
+      "name": "Realistic Parkour",
+      "playing": 14631,
+      "genre": "Simulation",
+      "approval": 65,
+      "url": "https://www.roblox.com/games/118806259653756",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-6d13551525c59b3fc41f456ee020b1e2/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10771959469,
+      "place_id": 113191753203169,
+      "name": "CALAMITY [RELEASE] ",
+      "playing": 166347,
+      "genre": "RPG",
+      "approval": 87,
+      "url": "https://www.roblox.com/games/113191753203169",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-85cc68e45445598888d93781c70e9791/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10780756298,
+      "place_id": 80903798759215,
+      "name": "[NEW] Juragan Kost Simulator",
+      "playing": 58909,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/80903798759215",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0e148f5daf503f311f1e51fe9a8d6891/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10790028966,
+      "place_id": 75607901520618,
+      "name": "Run a Country",
+      "playing": 12967,
+      "genre": "Simulation",
+      "approval": 84,
+      "url": "https://www.roblox.com/games/75607901520618",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-e2e3fca1ce0b245156ceb7a1aaeadf45/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10785898290,
+      "place_id": 118491569200856,
+      "name": "One Armed Drivers [ALPHA]",
+      "playing": 10909,
+      "genre": "Adventure",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/118491569200856",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-87c5118e13afa03ab0a8d1e45f883b42/768/432/Image/Png/noFilter"
+    }
+  ]
+}

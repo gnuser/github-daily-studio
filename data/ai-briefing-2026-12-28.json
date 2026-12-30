@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "title": "AI 日报",
+  "generated_at": "2026-12-28T03:07:46.485051+00:00",
+  "window": {
+    "start": "2026-12-27T03:07:46.485051+00:00",
+    "end": "2026-12-28T03:07:46.485051+00:00"
+  },
+  "summary": "Claude 云端会话故障已恢复，部分文件可能受损。",
+  "coverage_note": "依据 Anthropic 官方状态页整理；论坛活动日期未当作产品发布日期。",
+  "items": [
+    {
+      "id": "claude-cloud-session-incident",
+      "category": "服务动态",
+      "title": "Claude 云端会话恢复，官方提示检查文件",
+      "summary": "Anthropic 表示，12 月 27 日 Claude Code 网页版和 Cowork 的会话故障已解决，但部分云端文件可能缺失或损坏。官方建议检查当日 10:40–11:30 UTC 使用过的会话、聊天及项目文件；发现异常时使用新会话，并保留旧会话。",
+      "event_date": "2026-12-27",
+      "date_precision": "day",
+      "collected_at": "2026-12-28T03:07:46.485051+00:00",
+      "source": {
+        "title": "Claude 官方状态页",
+        "url": "https://anthropic.statuspage.io/"
+      }
+    }
+  ]
+}

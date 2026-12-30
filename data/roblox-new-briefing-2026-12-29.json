@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T03:06:19.053Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10787602997,
+      "place_id": 93424865142343,
+      "name": "Last Warzone",
+      "playing": 51043,
+      "genre": "Shooter",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/93424865142343",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-f947dcc86164e65cf28301af56e6952f/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10779111683,
+      "place_id": 137507173301352,
+      "name": "Be the Worst Student!",
+      "playing": 18095,
+      "genre": "Survival",
+      "approval": 94,
+      "url": "https://www.roblox.com/games/137507173301352",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-e2a7dded4e4bf0d6b6e28829aae80e41/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10787987220,
+      "place_id": 77232387362321,
+      "name": "PorePop! Removes Blackheads ASMR",
+      "playing": 31056,
+      "genre": "Simulation",
+      "approval": 74,
+      "url": "https://www.roblox.com/games/77232387362321",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-145198d9709fa56710f6a4fb66b9f030/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10779831424,
+      "place_id": 139630962641651,
+      "name": "💧Water Minigames!",
+      "playing": 18721,
+      "genre": "Party & Casual",
+      "approval": 82,
+      "url": "https://www.roblox.com/games/139630962641651",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-ec6092cefb0e0669ef1370adad9ccbbb/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10788077468,
+      "place_id": 101258063161533,
+      "name": "THATS NOT AUNTIE",
+      "playing": 34125,
+      "genre": "Adventure",
+      "approval": 93,
+      "url": "https://www.roblox.com/games/101258063161533",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-9cad8c4231405284fc0c364c9ea3c23f/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10791341545,
+      "place_id": 103768140718781,
+      "name": "Surf Giant Wave",
+      "playing": 25194,
+      "genre": "Sports & Racing",
+      "approval": 97,
+      "url": "https://www.roblox.com/games/103768140718781",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c5e74984a845c2cb57b71986b140dd9c/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10780756298,
+      "place_id": 80903798759215,
+      "name": "[NEW] Juragan Kost Simulator",
+      "playing": 54259,
+      "genre": "Simulation",
+      "approval": 97,
+      "url": "https://www.roblox.com/games/80903798759215",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0e148f5daf503f311f1e51fe9a8d6891/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10771959469,
+      "place_id": 113191753203169,
+      "name": "CALAMITY [RELEASE] ",
+      "playing": 141730,
+      "genre": "RPG",
+      "approval": 88,
+      "url": "https://www.roblox.com/games/113191753203169",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-85cc68e45445598888d93781c70e9791/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10788705688,
+      "place_id": 84695591591923,
+      "name": "Drive An Uber [🎁]",
+      "playing": 19463,
+      "genre": "Simulation",
+      "approval": 87,
+      "url": "https://www.roblox.com/games/84695591591923",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-54d6a74b2863a691fe74c5cc67a5ed93/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10786125238,
+      "place_id": 111575944099243,
+      "name": "RagDoll Airplane",
+      "playing": 10989,
+      "genre": "Simulation",
+      "approval": 57,
+      "url": "https://www.roblox.com/games/111575944099243",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-1dacf10b5b07380ab606228fe9faeb9c/768/432/Image/Png/noFilter"
+    }
+  ]
+}
