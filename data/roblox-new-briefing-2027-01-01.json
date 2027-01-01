@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:16:09.825Z",
+  "source": "https://www.roblox.com/charts",
+  "sort": "up-and-coming",
+  "scope": "所有地区 · 所有设备",
+  "games": [
+    {
+      "rank": 1,
+      "universe_id": 10786884968,
+      "place_id": 98440368952605,
+      "name": "Phonk Chess[New Pieces!]",
+      "playing": 67448,
+      "genre": "Strategy",
+      "approval": 65,
+      "url": "https://www.roblox.com/games/98440368952605",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c3a19cd9f2a37a97d25c96dc0b01a2df/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 2,
+      "universe_id": 10787667405,
+      "place_id": 132335197074703,
+      "name": "Giftsplosion",
+      "playing": 48768,
+      "genre": "Entertainment",
+      "approval": 80,
+      "url": "https://www.roblox.com/games/132335197074703",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-b9b15d8d4b0b723839974c3a45b7846b/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 3,
+      "universe_id": 10790264741,
+      "place_id": 109198498098714,
+      "name": "[🎄] Color Mix",
+      "playing": 26620,
+      "genre": "Party & Casual",
+      "approval": 89,
+      "url": "https://www.roblox.com/games/109198498098714",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-2193f81d1c04556ae269d422d767963d/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 4,
+      "universe_id": 10787579511,
+      "place_id": 118806259653756,
+      "name": "Realistic Parkour",
+      "playing": 22071,
+      "genre": "Simulation",
+      "approval": 84,
+      "url": "https://www.roblox.com/games/118806259653756",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-6d13551525c59b3fc41f456ee020b1e2/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 5,
+      "universe_id": 10791474046,
+      "place_id": 117954458043621,
+      "name": "Don't Get Kicked!",
+      "playing": 21458,
+      "genre": "Party & Casual",
+      "approval": 95,
+      "url": "https://www.roblox.com/games/117954458043621",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-ff5c0e14ebb6b08cfb19a9a85cd45711/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 6,
+      "universe_id": 10787394840,
+      "place_id": 133967258170017,
+      "name": "Anomaly Elevator",
+      "playing": 19028,
+      "genre": "Survival",
+      "approval": 91,
+      "url": "https://www.roblox.com/games/133967258170017",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-19a300395a8c7108f0e5a3403c1cf80f/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 7,
+      "universe_id": 10791475179,
+      "place_id": 76062306154537,
+      "name": "Draw Your Bodyguard",
+      "playing": 12046,
+      "genre": "Simulation",
+      "approval": 83,
+      "url": "https://www.roblox.com/games/76062306154537",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-d51a3cb94463e2cde6a316f2bacba7b7/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 8,
+      "universe_id": 10789752563,
+      "place_id": 112145541057712,
+      "name": "Mix Match 🎨",
+      "playing": 8768,
+      "genre": "Party & Casual",
+      "approval": 85,
+      "url": "https://www.roblox.com/games/112145541057712",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-0f8a3a55d62b0dc0ad5d4a9ad4f395c0/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 9,
+      "universe_id": 10785898290,
+      "place_id": 118491569200856,
+      "name": "One Armed Drivers [ALPHA]",
+      "playing": 13428,
+      "genre": "Simulation",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/118491569200856",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-87c5118e13afa03ab0a8d1e45f883b42/768/432/Image/Png/noFilter"
+    },
+    {
+      "rank": 10,
+      "universe_id": 10791341545,
+      "place_id": 103768140718781,
+      "name": "Surf Giant Wave",
+      "playing": 17825,
+      "genre": "Sports & Racing",
+      "approval": 96,
+      "url": "https://www.roblox.com/games/103768140718781",
+      "thumbnail": "https://tr.rbxcdn.com/180DAY-c5e74984a845c2cb57b71986b140dd9c/768/432/Image/Png/noFilter"
+    }
+  ]
+}
