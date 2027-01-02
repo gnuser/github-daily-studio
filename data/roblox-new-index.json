@@ -1,5 +1,12 @@
 [
   {
+    "id": "roblox-new-2027-01-02",
+    "type": "roblox-new",
+    "date": "2027-01-02",
+    "title": "新游上榜",
+    "dataUrl": "./data/roblox-new-briefing-2027-01-02.json"
+  },
+  {
     "id": "roblox-new-2027-01-01",
     "type": "roblox-new",
     "date": "2027-01-01",

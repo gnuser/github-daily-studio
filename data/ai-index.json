@@ -1,5 +1,12 @@
 [
   {
+    "id": "ai-2027-01-02",
+    "type": "ai",
+    "date": "2027-01-02",
+    "title": "AI 日报",
+    "dataUrl": "./data/ai-briefing-2027-01-02.json"
+  },
+  {
     "id": "ai-2027-01-01",
     "type": "ai",
     "date": "2027-01-01",

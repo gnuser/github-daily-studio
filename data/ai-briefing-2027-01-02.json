@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "title": "AI 日报",
+  "generated_at": "2027-01-02T04:33:34.794932+00:00",
+  "window": {
+    "start": "2027-01-01T03:15:46.832Z",
+    "end": "2027-01-02T03:15:46.832Z"
+  },
+  "summary": "Anthropic 确认 Claude iOS 购买故障已解决。",
+  "coverage_note": "按任务触发时间回溯 24 小时。事件日期指解决通报发布日期。",
+  "items": [
+    {
+      "id": "claude-ios-purchases-resolved",
+      "category": "服务动态",
+      "title": "Claude iOS 购买恢复，官方确认影响持续约 6 小时",
+      "summary": "Anthropic 于北京时间 1 月 1 日 11 时 19 分发布最终通报，确认故障从 12 月 31 日 23 时 10 分持续到 1 月 1 日 5 时 20 分。已扣费但仍看不到套餐的用户，可在设置的账单页面选择“恢复购买”。",
+      "event_date": "2027-01-01",
+      "date_precision": "day",
+      "collected_at": "2027-01-02T04:33:34.794932+00:00",
+      "source": {
+        "title": "Claude 官方故障公告",
+        "url": "https://anthropic.statuspage.io/incidents/69zc2j27fhhf"
+      }
+    }
+  ]
+}
